@@ -1,0 +1,23 @@
+# Arquivos de Build do Maven
+/target/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Log de dependências
+*.log
+
+# Arquivos do IDE (VS Code)
+.vscode/
+.history/
+*.code-workspace
+
+# Arquivos de Log e Cache do Sistema
+*.iml
+.DS_Store
+
+# ARQUIVOS CONFIDENCIAIS (CHAVES) - CRUCIAL!
+# Isso garante que sua chave do Firebase NÃO VÁ para o repositório público.
+src/main/resources/firebase-key.json
